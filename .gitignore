@@ -1,0 +1,13 @@
+target/
+backend/target/
+frontend/target/
+.idea/
+.vscode/
+*.iml
+*.log
+*.class
+
+.env
+.DS_Store
+
+docker-data/
